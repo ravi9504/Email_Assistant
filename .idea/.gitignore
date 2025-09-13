@@ -1,0 +1,19 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# .gitignore
+node_modules/
+*.exe
+*.pdf
+*.docx
+*.jpg
+*.png
+*.zip
+*.msi
+AppData/
+Desktop/
+Documents/
+Downloads/
+*.log
